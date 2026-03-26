@@ -7,3 +7,4 @@
 - 2026-03-23: add whitelist merkle verification
 - 2026-03-26: fix nonce handling in mint
 - 2026-03-26: add metadata generation script
+- 2026-03-26: add initial project scaffold
