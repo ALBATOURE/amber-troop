@@ -5,3 +5,4 @@
 - 2026-03-22: add frontend skeleton
 - 2026-03-23: add pinata upload helper
 - 2026-03-23: add whitelist merkle verification
+- 2026-03-26: fix nonce handling in mint
