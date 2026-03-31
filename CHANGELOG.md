@@ -11,3 +11,4 @@
 - 2026-03-28: fix nonce handling in mint
 - 2026-03-29: clean up unused imports
 - 2026-03-31: fix mint logic edge case
+- 2026-03-31: add metadata generation script
